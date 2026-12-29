@@ -1,0 +1,90 @@
+Raw shape: (11500, 180)
+Columns head/tail: ['Unnamed', 'X1', 'X2'] ... ['X177', 'X178', 'y']
+Clean shape: (11500, 179)
+
+5-class distribution:
+1    2300
+2    2300
+3    2300
+4    2300
+5    2300
+
+Binary distribution (1=seizure):
+0    9200
+1    2300
+
+Extracting features...
+Feature matrix: (11500, 30)
+
+===== Binary Classification =====
+
+--- SVM_RBF ---
+Accuracy: 0.987
+F1 (seizure): 0.9679
+              precision    recall  f1-score   support
+
+ non-seizure     0.9962    0.9875    0.9918      1840
+     seizure     0.9517    0.9848    0.9679       460
+
+    accuracy                         0.9870      2300
+   macro avg     0.9739    0.9861    0.9799      2300
+weighted avg     0.9873    0.9870    0.9870      2300
+
+
+--- RandomForest ---
+Accuracy: 0.9865
+F1 (seizure): 0.966
+              precision    recall  f1-score   support
+
+ non-seizure     0.9897    0.9935    0.9916      1840
+     seizure     0.9735    0.9587    0.9660       460
+
+    accuracy                         0.9865      2300
+   macro avg     0.9816    0.9761    0.9788      2300
+weighted avg     0.9865    0.9865    0.9865      2300
+
+
+Top-10 features (RF, Binary):
+std: 0.1559
+log_total_power: 0.1523
+hjorth_activity: 0.1326
+rms: 0.1175
+p2p: 0.0974
+log_energy: 0.0775
+line_length: 0.0761
+mean_abs: 0.0528
+hjorth_complexity: 0.0214
+alpha_rel: 0.0165
+
+===== 5-Class Classification =====
+
+--- SVM_RBF ---
+Accuracy: 0.7983
+Macro-F1: 0.7955
+              precision    recall  f1-score   support
+
+           1     0.9740    0.9783    0.9761       460
+           2     0.7047    0.5239    0.6010       460
+           3     0.6286    0.7652    0.6902       460
+           4     0.8912    0.8543    0.8724       460
+           5     0.8081    0.8696    0.8377       460
+
+    accuracy                         0.7983      2300
+   macro avg     0.8013    0.7983    0.7955      2300
+weighted avg     0.8013    0.7983    0.7955      2300
+
+
+--- RandomForest ---
+Accuracy: 0.8109
+Macro-F1: 0.8098
+              precision    recall  f1-score   support
+
+           1     0.9720    0.9826    0.9773       460
+           2     0.7400    0.6435    0.6884       460
+           3     0.6928    0.7304    0.7111       460
+           4     0.8782    0.8304    0.8536       460
+           5     0.7748    0.8674    0.8185       460
+
+    accuracy                         0.8109      2300
+   macro avg     0.8115    0.8109    0.8098      2300
+weighted avg     0.8115    0.8109    0.8098      2300
