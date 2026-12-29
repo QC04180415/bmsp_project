@@ -88,3 +88,30 @@ Macro-F1: 0.8098
     accuracy                         0.8109      2300
    macro avg     0.8115    0.8109    0.8098      2300
 weighted avg     0.8115    0.8109    0.8098      2300
+
+
+===== 5-Fold Stratified Cross-Validation (Binary) =====
+
+--- SVM_RBF ---
+Fold F1: [0.9699 0.9689 0.9689 0.9668 0.9794]
+Mean F1: 0.9708 +/- 0.0044
+Mean Accuracy: 0.9882 +/- 0.0018
+
+--- RandomForest ---
+Fold F1: [0.9641 0.9697 0.9683 0.9663 0.9739]
+Mean F1: 0.9685 +/- 0.0033
+Mean Accuracy: 0.9874 +/- 0.0013
+
+===== 5-Fold Stratified Cross-Validation (5-Class) =====
+
+--- SVM_RBF ---
+Fold Accuracy: [0.7943 0.8078 0.7991 0.7948 0.7648]
+Mean Accuracy: 0.7922 +/- 0.0145
+Fold Macro-F1: [0.7925 0.8063 0.7985 0.7939 0.7628]
+Mean Macro-F1: 0.7908 +/- 0.0148
+
+--- RandomForest ---
+Fold Accuracy: [0.8    0.8078 0.8013 0.8017 0.7939]
+Mean Accuracy: 0.8010 +/- 0.0044
+Fold Macro-F1: [0.7993 0.8072 0.801  0.8012 0.793 ]
+Mean Macro-F1: 0.8004 +/- 0.0046
